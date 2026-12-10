@@ -8,6 +8,6 @@
 - 😄 Pronouns: She/her
 -->
 
-- 🔭 I’m working on an indie project with my small team, I know how to use GameMaker, Unity and RpgMaker
+- 🔭 I’m working on an indie project with my small team; I know how to use GameMaker, Unity and RpgMaker
 - 🌱 I’m currently learning both Java and GML
 - 📫 You can reach me via my email and my socials
