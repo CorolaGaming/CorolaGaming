@@ -7,3 +7,8 @@
 - 📫 How to reach me: via my email or on my socials
 - 😄 Pronouns: She/her
 -->
+
+- 🔭 I’m currently working on an indie project made with the same tools as Undertale
+- 🌱 I’m currently learning both Java and GML
+- 📫 How to reach me: via my email or on my socials
+- 😄 Pronouns: She/her
